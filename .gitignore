@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 # Ignore all the folders created by the scripts containing data
 data/
 output/
 .vscode/
 .env
+=======
+# Ignore all the folders created by the scripts containing data
+data/
+output/
+.vscode/
+.env
+>>>>>>> 016f348c6a5edde7dca0b2c27cfec9025ec81f9e
