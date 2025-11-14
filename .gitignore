@@ -1,0 +1,5 @@
+# Ignore all the folders created by the scripts containing data
+data/
+output/
+.vscode/
+.env
